@@ -6,14 +6,14 @@ MDMcleaner is a pipeline, implemented in python, that is specifically designed f
 
 The main script to run this pipeline is ```mdmcleaner.py```. This script run different commands for different tasks. Each of these commands has its own help function, accessible via the option ```-h``` or ```--help```.
 The different available commands are:
- - **clean** the major MDMcleaner workflow for assessing and filtering genome contamination 
- - **set_configs** can be used to change global or local settings. Will modify or create 'mdmcleaner.config'-files
- - **show_configs** lists the currently applicable MDMcleaner settings/configurations
- - **makedb** downloads and processes reference data into a MDMclenaner reference database. May have a LONG run-time but can be aborted and resumed
- - **get_markers** an accessory command for extracting marker gene sequences from input genomes
- - **completeness** an accessory command for "quick-and-dirty" assessment of bin completeness based on universally required types or tRNAs
- - **refdb_contams** EXPERIMENTAL: evaluates refDBambiguity overviewfiles and adds obvious refDB contaminations to the blacklist
- - **acc2taxpath** Get full taxonomic path associated with a specific input accession. Currently only works for MDMcleaner/GTDB accessions, but support for NCBI accession-numbers will follow soon
- - **check_dependencies** Just check if all dependencies are being met
- - **version** show version info and quit 
+ - **[clean](https://github.com/KIT-IBG-5/mdmcleaner/wiki/The-'clean'-command)**:   the major MDMcleaner workflow for assessing and filtering genome contamination 
+ - **set_configs**:   can be used to change global or local settings. Will modify or create 'mdmcleaner.config'-files
+ - **show_configs**:   lists the currently applicable MDMcleaner settings/configurations
+ - **makedb**:   downloads and processes reference data into a MDMclenaner reference database. May have a LONG run-time but can be aborted and resumed
+ - **get_markers**:   an accessory command for extracting marker gene sequences from input genomes
+ - **completeness**:   an accessory command for "quick-and-dirty" assessment of bin completeness based on universally required types or tRNAs
+ - **refdb_contams**:   EXPERIMENTAL: evaluates refDBambiguity overviewfiles and adds obvious refDB contaminations to the blacklist
+ - **acc2taxpath**:   Get full taxonomic path associated with a specific input accession. Currently only works for MDMcleaner/GTDB accessions, but support for NCBI accession-numbers will follow soon
+ - **check_dependencies**:   Just check if all dependencies are being met
+ - **version**:   show version info and quit 
 
