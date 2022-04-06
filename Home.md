@@ -9,7 +9,7 @@ The different available commands are:
  - **[clean](https://github.com/KIT-IBG-5/mdmcleaner/wiki/The-'clean'-command)**:   the major MDMcleaner workflow for assessing and filtering genome contamination 
  - **set_configs**:   can be used to change global or local settings. Will modify or create 'mdmcleaner.config'-files
  - **show_configs**:   lists the currently applicable MDMcleaner settings/configurations
- - **makedb**:   downloads and processes reference data into a MDMclenaner reference database. May have a LONG run-time but can be aborted and resumed
+ - **[makedb](https://github.com/KIT-IBG-5/mdmcleaner/wiki/Getting-the-reference-database)**:   downloads and processes reference data into a MDMclenaner reference database. May have a LONG run-time but can be aborted and resumed
  - **get_markers**:   an accessory command for extracting marker gene sequences from input genomes
  - **completeness**:   an accessory command for "quick-and-dirty" assessment of bin completeness based on universally required types or tRNAs
  - **refdb_contams**:   EXPERIMENTAL: evaluates refDBambiguity overviewfiles and adds obvious refDB contaminations to the blacklist
