@@ -12,17 +12,19 @@ MDMcleaner only runs on UNIX plattforms
 
 # Option 1: downloading or cloning this repository
 ## downloading
-The basic pipeline (without dependencies) can simply be downloaded from the github_repository. 
+The basic pipeline (without dependencies) can simply be downloaded from the github_repository.
+
 This can be done, e.g. by downloading the most recent version as [zip-archive](https://github.com/KIT-IBG-5/mdmcleaner/archive/refs/heads/master.zip) and then uncompressing it:
 ```
 wget https://github.com/KIT-IBG-5/mdmcleaner/archive/refs/heads/master.zip && unzip master.zip && rm master.zip && mv mdmcleaner-master mdmcleaner
 ```
-alternatively you could simply clone this repository using git:
+_Alternatively_ you could simply clone this repository using git:
 ```
 git clone https://github.com/KIT-IBG-5/mdmcleaner.git
 ```
 ## specifying the mdmcleaner location
 in order to run mdmcleaner you would either always have to specify the full path to ```mdmcleaner.py```, OR you could [add the mdmcleaner-folder to your PATH variable](https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7#linux) by modifying the .bash_rc file located in your home folder:
+
 **A.)** first always remember to backup your bash_rc file:
 ```
 cp .bash_rc .bash_rc.bkp
@@ -39,7 +41,9 @@ export PATH="$PATH:/absolute/path/to/mdmcleaner"
 ```
 echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bash_rc
 ```
-**ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!!** However the pipeline still won't be functional until all dependencies have been installed as well...
+**ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
+
+However the pipeline still won't be functional until all dependencies have been installed as well...
 ## installing the dependencies using conda
 The by far easiest way to install all dependencies is simply to use [(bio-)conda](http://www.ddocent.com//bioconda/).
 
