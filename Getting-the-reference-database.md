@@ -7,6 +7,7 @@ In order to download the most recent reference dataset you should use the ```mak
 
 The downloaded database will be located in the specified target folder, in the form of a "gtdb" subfolder (This may seem unecessary convoluted, but we plan to optionally allow the use of the ncbi-taxonomy as well, which will require a seperate "ncbi" database subfolder at the same base-location. So we are sticking with this system now)
 
+# Usage
 ```
 usage: mdmcleaner.py makedb [-h] [-o OUTDIR] [-c CONFIGFILE] [--verbose] [--quiet]
 
