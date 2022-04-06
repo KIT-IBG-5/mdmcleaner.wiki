@@ -5,7 +5,7 @@ For reproducability and testing purposes, the database version used during the w
 
 In order to download the most recent reference dataset you should use the ```makedb``` command of mdmcleaner.py. **Because the download and procesing takes so long, it is highly recommended to run the makedb process with [nohup](https://en.wikipedia.org/wiki/Nohup) or [screen](https://en.wikipedia.org/wiki/GNU_Screen) and as a background job!** (see examples below). 
 
-The downloaded database will be located in the specified target folder, in the form of a "gtdb" subfolder (This may seem unecessary convoluted, but we plan to optionally allow the use of the ncbi-taxonomy as well, which will require a seperate "ncbi" database subfolder at the same base-location. So we are sticking with this system now)
+The downloaded database will be located in the specified target folder, in the form of a "gtdb" subfolder (This may seem strange considering that the database combines datasets from Silva and Refseq as well, however it is based on the GTDB taxonomy, which is indicated by the subfolder name. We plan to optionally allow the use of the ncbi-taxonomy as well, which will require a seperate "ncbi" database subfolder at the same base-location. So we are sticking with this system for now)
 
 # Usage
 ```
