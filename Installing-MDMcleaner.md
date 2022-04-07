@@ -25,21 +25,21 @@ git clone https://github.com/KIT-IBG-5/mdmcleaner.git
 ## specifying the mdmcleaner location
 in order to run mdmcleaner you would either always have to specify the full path to ```mdmcleaner.py```, OR you could [add the mdmcleaner-folder to your PATH variable](https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7#linux) by modifying the .bash_rc file located in your home folder:
 
-**A.)** first always remember to backup your bash_rc file:
+**A.)** first always remember to backup your bashrc file:
 ```
-cp .bash_rc .bash_rc.bkp
+cp .bash_rc .bashrc.bkp
 ```
 **B1.)** then open your bash_rc file with your text-editor of choice (e.g. nano)
 ```
-nano .bash_rc
+nano .bashrc
 ```
-add the following line (**If you are using conda and have conda initialized in your ```bash_rc```, add that line _after_ the conda initialization part**), then save and close your bash_rc. finally close and reopen your terminal.
+add the following line (**If you are using conda and have conda initialized in your ```bashrc```, add that line _after_ the conda initialization part**), then save and close your bash_rc. finally close and reopen your terminal.
 ```
 export PATH="$PATH:/absolute/path/to/mdmcleaner"
 ```
 **B2.)** if you are _not_ (yet) using conda, you can also automatically append that line to your ```.bash_rc``` by using:
 ```
-echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bash_rc
+echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bashrc
 ```
 **ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
 
