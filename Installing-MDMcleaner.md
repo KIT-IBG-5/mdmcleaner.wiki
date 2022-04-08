@@ -10,7 +10,33 @@
 - prodigal v 2.6.3 (ORF/CDS-prediction)
 MDMcleaner only runs on UNIX plattforms
 
-# Option 1: downloading or cloning this repository
+# installing the dependencies using conda
+The by far easiest way to install all dependencies is simply to use [(bio-)conda](http://www.ddocent.com//bioconda/).
+
+**A.)** if you are not yet using conda, install and initialize it (it does not require any admin rights to use or install!)
+
+**B.)** create a designated mdmcleaner environment that contains all above listed dependencies:
+```
+conda create -y -n mdmcleaner_env python=3.10 biopython blast=2.12.0 diamond hmmer barrnap aragorn prodigal
+```
+
+**C.)** whenever you want to use mdmcleaner, simply activate the corresponding environment first
+```
+conda activate mdmcleaner
+```
+to deactivate the conda environment again, simply run:
+```
+conda deactivate
+```
+
+# Installing MDMcleaner Option 1: installing via pip
+activate your above mentioned mdmcleaner conda environment
+``` conda activate mdmcleaner```
+then simply use pip to install mdmceaner into this environment
+``` pip install mdmcleaner```
+Thats it! Now you can simply run the ```mdmcleaner``` wrapper script which is already deposited in your PATH
+
+# Installing MDMcleaner Option 2: downloading or cloning this repository (the more complicated option)
 ## downloading
 The basic pipeline (without dependencies) can simply be downloaded from the github_repository.
 
@@ -43,22 +69,5 @@ echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bashrc
 ```
 **ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
 
-However the pipeline still won't be functional until all dependencies have been installed as well...
-## installing the dependencies using conda
-The by far easiest way to install all dependencies is simply to use [(bio-)conda](http://www.ddocent.com//bioconda/).
+In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip, you need to add the extension). However the pipeline still won't be functional until all dependencies have been installed as well...
 
-**A.)** if you are not yet using conda, install and initialize it (it does not require any admin rights to use or install!)
-
-**B.)** create a designated mdmcleaner environment that contains all above listed dependencies:
-```
-conda create -y -n mdmcleaner_env python=3.10 biopython blast=2.12.0 diamond hmmer barrnap aragorn prodigal
-```
-
-**C.)** whenever you want to use mdmcleaner, simply activate the corresponding environment first
-```
-conda activate mdmcleaner
-```
-to deactivate the conda environment again, simply run:
-```
-conda deactivate
-```
