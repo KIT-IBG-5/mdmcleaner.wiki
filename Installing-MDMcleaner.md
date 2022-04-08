@@ -71,5 +71,5 @@ echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bashrc
 ```
 **ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
 
-In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip, you need to add the extension). However the pipeline still won't be functional until all [dependencies](# have been installed as well...
+In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip, you need to add the extension). However the pipeline still won't be functional until all [dependencies](https://github.com/KIT-IBG-5/mdmcleaner/wiki/Installing-MDMcleaner#installing-the-dependencies-using-conda) have been installed as well...
 
