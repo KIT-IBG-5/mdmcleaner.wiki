@@ -4,7 +4,7 @@ MDMcleaner is a reference-DB contamination aware pipeline for reliable contig cl
 
 MDMcleaner is a pipeline, implemented in python, that is specifically designed for the more fragmented genomes that represent most of the microbial dark matter MAGs and SAGs.
 
-The main script to run this pipeline is ```mdmcleaner.py```. This script run different commands for different tasks. Each of these commands has its own help function, accessible via the option ```-h``` or ```--help```.
+The main script to run this pipeline is ```mdmcleaner.py``` or, if you installed this via pip simply ```mdmcleaner```. This script run different commands for different tasks. Each of these commands has its own help function, accessible via the option ```-h``` or ```--help```.
 The different available commands are:
  - **[clean](https://github.com/KIT-IBG-5/mdmcleaner/wiki/The-'clean'-command)**:   the major MDMcleaner workflow for assessing and filtering genome contamination 
  - **set_configs**:   can be used to change global or local settings. Will modify or create 'mdmcleaner.config'-files
