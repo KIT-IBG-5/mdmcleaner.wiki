@@ -30,11 +30,13 @@ conda deactivate
 ```
 
 # Installing MDMcleaner Option 1: installing via pip
-activate your above mentioned mdmcleaner conda environment
+**A.)** activate your above mentioned mdmcleaner conda environment
 ``` conda activate mdmcleaner```
-then simply use pip to install mdmceaner into this environment
+
+**B.)** then simply use pip to install mdmceaner into this environment
 ``` pip install mdmcleaner```
-Thats it! Now you can simply run the ```mdmcleaner``` wrapper script which is already deposited in your PATH
+
+**C.)** Thats it! Now you can simply run the ```mdmcleaner``` wrapper script which is already deposited in your PATH
 
 # Installing MDMcleaner Option 2: downloading or cloning this repository (the more complicated option)
 ## downloading
@@ -69,5 +71,5 @@ echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bashrc
 ```
 **ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
 
-In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip, you need to add the extension). However the pipeline still won't be functional until all dependencies have been installed as well...
+In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip, you need to add the extension). However the pipeline still won't be functional until all [dependencies](# have been installed as well...
 
