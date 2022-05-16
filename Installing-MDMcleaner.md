@@ -10,37 +10,25 @@
 - prodigal v 2.6.3 (ORF/CDS-prediction)
 MDMcleaner only runs on UNIX plattforms
 
-# installing the dependencies using conda
-The by far easiest way to install all dependencies is simply to use [(bio-)conda](http://www.ddocent.com//bioconda/).
+# Installing MDMcleaner (and all dependencies) Option 1: ![](https://anaconda.org/bioconda/mdmcleaner/badges/installer/conda.svg)
+  **Creating a dedicated environment:**
+  - run ```conda create -n mdmcleaner_env -c bioconda mdmcleaner```
+  - then run ```conda activate mdmcleaner_env``´ to activate and ```conda deactivate``` to deactivate
+  **Installing into currently active conda environment:**
+  - run ```conda install -c bioconda mdmcleaner```
 
-**A.)** if you are not yet using conda, install and initialize it (it does not require any admin rights to use or install!)
+# Installing MDMcleaner Option 2: installing via pip [![PyPI version](https://badge.fury.io/py/mdmcleaner.svg)](https://badge.fury.io/py/mdmcleaner)
+**A.)** install the [dependencies](#Dependencies).  
 
-**B.)** create a designated mdmcleaner environment that contains all above listed dependencies:
-```
-conda create -y -n mdmcleaner_env python=3.10 biopython blast=2.12.0 diamond hmmer barrnap aragorn prodigal
-```
+**B.)** run ``` pip install mdmcleaner```
 
-**C.)** whenever you want to use mdmcleaner, simply activate the corresponding environment first
-```
-conda activate mdmcleaner
-```
-to deactivate the conda environment again, simply run:
-```
-conda deactivate
-```
+# Installing MDMcleaner Option 3: downloading or cloning this repository (the most complicated option) 
 
-# Installing MDMcleaner Option 1: installing via pip
-**A.)** activate your above mentioned mdmcleaner conda environment
-``` conda activate mdmcleaner```
+   **A.) first download and install the [above listed dependencies](#Dependencies)**
 
-**B.)** then simply use pip to install mdmceaner into this environment
-``` pip install mdmcleaner```
+   **B.) download the mdmcleaner source code***
 
-**C.)** Thats it! Now you can simply run the ```mdmcleaner``` wrapper script which is already deposited in your PATH
-
-# Installing MDMcleaner Option 2: downloading or cloning this repository (the more complicated option)
-## downloading
-The basic pipeline (without dependencies) can simply be downloaded from the github_repository.
+The basic mdmcleaner pipeline can simply be downloaded from the github_repository.
 
 This can be done, e.g. by downloading the most recent version as [zip-archive](https://github.com/KIT-IBG-5/mdmcleaner/archive/refs/heads/master.zip) and then uncompressing it:
 ```
@@ -50,14 +38,16 @@ _Alternatively_ you could simply clone this repository using git:
 ```
 git clone https://github.com/KIT-IBG-5/mdmcleaner.git
 ```
-## specifying the mdmcleaner location
+
+**C.) specify the mdmcleaner location**
+
 in order to run mdmcleaner you would either always have to specify the full path to ```mdmcleaner.py```, OR you could [add the mdmcleaner-folder to your PATH variable](https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7#linux) by modifying the .bash_rc file located in your home folder:
 
-**A.)** first always remember to backup your bashrc file:
+**C1.)** first always remember to backup your bashrc file:
 ```
 cp .bash_rc .bashrc.bkp
 ```
-**B1.)** then open your bash_rc file with your text-editor of choice (e.g. nano)
+**C2.)** then open your bash_rc file with your text-editor of choice (e.g. nano)
 ```
 nano .bashrc
 ```
@@ -65,11 +55,11 @@ add the following line (**If you are using conda and have conda initialized in y
 ```
 export PATH="$PATH:/absolute/path/to/mdmcleaner"
 ```
-**B2.)** if you are _not_ (yet) using conda, you can also automatically append that line to your ```.bash_rc``` by using:
+_alternatively,_ if you are _not_ (yet) using conda, you can also automatically append that line to your ```.bash_rc``` by using:
 ```
 echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bashrc
 ```
 **ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
 
-In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip, you need to add the extension). However the pipeline still won't be functional until all [dependencies](https://github.com/KIT-IBG-5/mdmcleaner/wiki/Installing-MDMcleaner#installing-the-dependencies-using-conda) have been installed as well...
+In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip or conda, you need to add the extension). 
 
