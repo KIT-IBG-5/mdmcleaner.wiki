@@ -22,7 +22,7 @@ MDMcleaner only runs on UNIX plattforms
 
 **B.)** run ``` pip install mdmcleaner```
 
-# Installing MDMcleaner Option 3: downloading or cloning this repository (the most complicated option) 
+# Installing MDMcleaner Option 3: downloading or cloning this repository (the most complicated option) [![GitHub version](https://badge.fury.io/gh/KIT-IBG-5%2Fmdmcleaner.svg)](https://badge.fury.io/gh/KIT-IBG-5%2Fmdmcleaner)
 
    **A.) first download and install the [above listed dependencies](#Dependencies)**
 
