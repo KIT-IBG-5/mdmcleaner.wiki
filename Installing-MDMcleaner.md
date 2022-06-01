@@ -22,11 +22,11 @@ MDMcleaner only runs on UNIX plattforms
 
 **B.)** run ``` pip install mdmcleaner```
 
-# Installing MDMcleaner Option 3: downloading or cloning this repository (the most complicated option) [![GitHub version](https://badge.fury.io/gh/KIT-IBG-5%2Fmdmcleaner.svg)](https://badge.fury.io/gh/KIT-IBG-5%2Fmdmcleaner)
+# Installing MDMcleaner Option 3: downloading or cloning this repository (to get the most recent development version) [![GitHub version](https://badge.fury.io/gh/KIT-IBG-5%2Fmdmcleaner.svg)](https://badge.fury.io/gh/KIT-IBG-5%2Fmdmcleaner)
 
    **A.) first download and install the [above listed dependencies](#Dependencies)**
 
-   **B.) download the mdmcleaner source code***
+   **B.) download the mdmcleaner source code**
 
 The basic mdmcleaner pipeline can simply be downloaded from the github_repository.
 
@@ -39,27 +39,7 @@ _Alternatively_ you could simply clone this repository using git:
 git clone https://github.com/KIT-IBG-5/mdmcleaner.git
 ```
 
-**C.) specify the mdmcleaner location**
-
-in order to run mdmcleaner you would either always have to specify the full path to ```mdmcleaner.py```, OR you could [add the mdmcleaner-folder to your PATH variable](https://gist.github.com/nex3/c395b2f8fd4b02068be37c961301caa7#linux) by modifying the .bash_rc file located in your home folder:
-
-**C1.)** first always remember to backup your bashrc file:
-```
-cp .bash_rc .bashrc.bkp
-```
-**C2.)** then open your bash_rc file with your text-editor of choice (e.g. nano)
-```
-nano .bashrc
-```
-add the following line (**If you are using conda and have conda initialized in your ```bashrc```, add that line _after_ the conda initialization part**), then save and close your bash_rc. finally close and reopen your terminal.
-```
-export PATH="$PATH:/absolute/path/to/mdmcleaner"
-```
-_alternatively,_ if you are _not_ (yet) using conda, you can also automatically append that line to your ```.bash_rc``` by using:
-```
-echo 'export PATH="$PATH:/absolute/path/to/mdmcleaner"' >> .bashrc
-```
-**ATTENTION: it is fundamental to use _DOUBLE_ redirection symbols (```>>```) and _NOT_ single ones !!! ALso it is fundamental to use the combination of single (') and double (") quotes _exactly_ as given above!** 
-
-In order to run MDMcleaner you now have to run ```mdmcleaner.py``` (if you did not install via pip or conda, you need to add the extension). 
-
+   **C.) create local wheel and install from that**
+ - enter the repository folder: ```cd mdmcleaner```
+ - create wheel: ```python setup.py bdist_wheel```
+ - install from local wheel file: ```pip install dist/*.whl```
